@@ -1,0 +1,6 @@
+name,description,difficulty
+Build a blog,Static site with posts,Easy
+Forecast sales,Time series forecasting,Hard
+Image classifier,CNN on small dataset,Medium
+Web scraper,Scrape product prices,Easy
+Chatbot,FAQ bot with RAG,Medium
